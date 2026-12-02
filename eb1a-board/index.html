@@ -883,6 +883,16 @@
         tagEn:"Separate filing status updated / Counsel review",
         replaceAllParagraphs:true
       };
+      sourceUpdates20261013["kunnan-park"]={
+        ...sourceUpdates20261013["kunnan-park"],
+        ko:"추천인의 서명 조건을 확인하여 케이스에 반영함. 수정 문안의 활용 여부를 검토 중.",
+        en:"Referee signing conditions received and recorded. Revised wording is under review for possible use.",
+        nextKo:"Expedite / 조건에 맞는 문안의 활용 여부 검토. 본인 / 검토 후 방향 결정.",
+        nextEn:"Expedite / Assess whether to use a letter within the confirmed conditions. Applicant / Decide after review.",
+        tagKo:"조건부 회신 / 팀 문안 검토",
+        tagEn:"Conditional reply / Counsel wording review",
+        replaceAllParagraphs:true
+      };
       for(const [id,update] of Object.entries(sourceUpdates20261013)){
         const card=document.getElementById(id);
         const text=update.append?document.createElement('p'):card.querySelector('p');
