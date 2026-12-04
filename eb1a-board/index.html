@@ -893,6 +893,15 @@
         tagEn:"Conditional reply / Counsel wording review",
         replaceAllParagraphs:true
       };
+      sourceUpdates20261013["eunjae-review"]={
+  "ko": "추천인 검토 의견을 반영한 수정본을 케이스에서 저장 및 재조회 확인함. 서명 대기.",
+  "en": "Referee feedback incorporated and revised draft verified in the case. Signature pending.",
+  "nextKo": "Expedite / 수정본과 기존 서명 경로 확인.",
+  "nextEn": "Expedite / Review the revised letter and verify the existing signing route.",
+  "tagKo": "수정본 저장 확인 / 서명 대기",
+  "tagEn": "Revision verified / Signature pending",
+  "replaceAllParagraphs": true
+};
       for(const [id,update] of Object.entries(sourceUpdates20261013)){
         const card=document.getElementById(id);
         const text=update.append?document.createElement('p'):card.querySelector('p');
